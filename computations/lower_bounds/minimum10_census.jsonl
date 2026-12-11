@@ -1,0 +1,9 @@
+{"n": 1, "connected": 1, "globally_controllable": 1, "with_wronskian_vertex": 1, "exceptions": 0}
+{"n": 2, "connected": 1, "globally_controllable": 0, "with_wronskian_vertex": 0, "exceptions": 0}
+{"n": 3, "connected": 2, "globally_controllable": 0, "with_wronskian_vertex": 0, "exceptions": 0}
+{"n": 4, "connected": 6, "globally_controllable": 0, "with_wronskian_vertex": 0, "exceptions": 0}
+{"n": 5, "connected": 21, "globally_controllable": 0, "with_wronskian_vertex": 0, "exceptions": 0}
+{"n": 6, "connected": 112, "globally_controllable": 8, "with_wronskian_vertex": 8, "exceptions": 0}
+{"n": 7, "connected": 853, "globally_controllable": 85, "with_wronskian_vertex": 85, "exceptions": 0}
+{"n": 8, "connected": 11117, "globally_controllable": 2275, "with_wronskian_vertex": 2275, "exceptions": 0}
+{"n": 9, "connected": 261080, "globally_controllable": 83034, "with_wronskian_vertex": 83034, "exceptions": 0}

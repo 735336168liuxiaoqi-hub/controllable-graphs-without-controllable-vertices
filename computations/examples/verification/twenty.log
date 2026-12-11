@@ -1,0 +1,7 @@
+attachment identities, connectivity and an odd cycle: passed
+h1 irreducible over Q: passed
+h2 irreducible over Q: passed
+F irreducible over Q: passed
+full characteristic polynomial and all 20 local gcds: passed
+det W modulo 1000003: 15629
+CERTIFIED: connected nonbipartite, globally controllable, no Wronskian vertex, d0=4.

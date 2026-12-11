@@ -1,0 +1,8 @@
+{"order": 2, "degree_patterns": 0, "full_span_patterns": 0, "distinct_row_realizations": 0, "nonsingular_realizations": 0}
+{"order": 3, "degree_patterns": 2, "full_span_patterns": 0, "distinct_row_realizations": 0, "nonsingular_realizations": 0}
+{"order": 4, "degree_patterns": 3, "full_span_patterns": 0, "distinct_row_realizations": 0, "nonsingular_realizations": 0}
+{"order": 5, "degree_patterns": 8, "full_span_patterns": 0, "distinct_row_realizations": 0, "nonsingular_realizations": 0}
+{"order": 6, "degree_patterns": 50, "full_span_patterns": 5, "distinct_row_realizations": 21, "nonsingular_realizations": 0}
+{"order": 7, "degree_patterns": 108, "full_span_patterns": 9, "distinct_row_realizations": 12, "nonsingular_realizations": 0}
+{"order": 8, "degree_patterns": 393, "full_span_patterns": 92, "distinct_row_realizations": 3103, "nonsingular_realizations": 1}
+CERTIFIED: no attachment with irreducible residual polynomial below order 9.

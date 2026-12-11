@@ -1,0 +1,5 @@
+connected controllable counterexample order = 10
+global walk determinant = 54784
+factor degrees = 1, 1, 8; Perron factor irreducible mod 71
+local gcd classes = {0: [2, 1], 1: [0, 1], 2: [0, 2, 1], 3: [2, 1], 4: [2, 1], 5: [0, 2, 1], 6: [0, 1], 7: [0, 1], 8: [0, 1], 9: [0, 1]}
+sharp global two-factor bound: order 6; det W = 8; Wr = [0, 1, 2]

@@ -1,0 +1,10 @@
+{
+  "order": 8,
+  "graphs": 11117,
+  "sha256": "0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036",
+  "rank_two_dominating": 913,
+  "nonuniform": 248,
+  "full_residual_support": 248,
+  "irreducible": 0,
+  "attachments": []
+}

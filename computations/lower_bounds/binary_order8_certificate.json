@@ -1,0 +1,58 @@
+{
+  "scope": "all nonconstant binary attachments of orders 8 through 8",
+  "counts": [
+    {
+      "order": 8,
+      "degree_patterns": 393,
+      "full_span_patterns": 92,
+      "distinct_row_realizations": 3103,
+      "nonsingular_realizations": 1
+    }
+  ],
+  "nonsingular_candidates": [
+    {
+      "order": 8,
+      "column_degrees": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        7
+      ],
+      "beta": 13,
+      "rows": [
+        "00011110",
+        "11100001",
+        "00011001",
+        "00010101",
+        "00001101",
+        "10000011",
+        "01000011",
+        "00100011"
+      ],
+      "determinant": -13,
+      "residual_coefficients_ascending": [
+        -13,
+        0,
+        73,
+        0,
+        -171,
+        0,
+        215,
+        0,
+        -155,
+        0,
+        63,
+        0,
+        -13,
+        0,
+        1
+      ],
+      "residual_factorization": "(x^2-1)^5 (x^4-8x^2+13)"
+    }
+  ],
+  "crosschecked": true
+}

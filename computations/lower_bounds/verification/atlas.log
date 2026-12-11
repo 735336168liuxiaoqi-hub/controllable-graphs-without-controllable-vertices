@@ -1,0 +1,8 @@
+versions: Python 3.13.9 SymPy 1.14.0 NetworkX 3.5 NumPy 2.3.5
+exact support decomposition: order 10, dimensions 2 2 4
+small nonuniform attachment and partial-join fixture: passed
+atlas screening (each labeled subset counted): {'graphs': 1249, 'rank_two_dominating_subsets': 606, 'nonuniform_subsets': 225, 'full_residual_support': 225, 'irreducible_residual': 0}
+exact partial-join factorizations and residual-space checks: 30
+No assertion of nonexistence beyond the screened orders is made.
+independent factor-first screening: 1249 graphs; 6 dominating candidates; 0 nonuniform survivors
+Computer-assisted consequence for quartic counterexamples: each side >= 8, order >= 16.

@@ -1,0 +1,4 @@
+sympy==1.14.0
+networkx==3.5
+numpy==2.3.5
+numba==0.62.1

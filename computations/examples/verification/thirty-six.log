@@ -1,0 +1,8 @@
+binary attachment identities, connectivity and bipartiteness: passed
+h1 irreducible over Q: modular certificates passed
+h2 irreducible over Q: modular certificates passed
+F irreducible over Q: modular certificates passed
+full order-36 characteristic polynomial: passed
+all 36 local gcds: opposite degree-16 residual factor
+det W modulo 1000003: 559319
+CERTIFIED: connected bipartite, globally controllable, no Wronskian vertex, d0=4.

@@ -1,0 +1,10 @@
+order,connected,globally_controllable,with_a_Wronskian_vertex
+1,1,1,1
+2,1,0,0
+3,2,0,0
+4,6,0,0
+5,21,0,0
+6,112,8,8
+7,853,85,85
+8,11117,2275,2275
+9,261080,83034,83034

@@ -1,0 +1,7 @@
+PASSED 8 11117 graphs; 913 rank-two subsets; 248 retained; no irreducible residual. Seconds 1.7125816345214844
+audit 9 50000 graphs
+audit 9 100000 graphs
+audit 9 150000 graphs
+audit 9 200000 graphs
+audit 9 250000 graphs
+PASSED 9 261080 graphs; 1524 rank-two subsets; 634 retained; no irreducible residual. Seconds 45.97227931022644
